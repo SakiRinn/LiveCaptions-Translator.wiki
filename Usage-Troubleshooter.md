@@ -30,10 +30,9 @@ Deal it as 404 error. I suggest use curl or postman to test this.
 More specifically, the endpoint you use did not give a valid output, or even no response at all.
 
 - Check your endpoint if it really exists. You can use 
-```bash
-telnet {{domain}} {{port}}
-```
-to test.
+  ```bash
+  telnet {{domain}} {{port}}
+  ```
 
 - Check your URI route if it is valid.
 
