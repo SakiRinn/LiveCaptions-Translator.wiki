@@ -21,7 +21,10 @@ Main Page gives its main functions, get the text from vanilla LiveCaptions and t
 
 ② will stop the translate function but log to database only.
 
-③ will pop up an external window, including transparent mode.
+③ will open an external window, allowing your subtitles to be transparently overlaid onto the screen.
+
+![40a402da-7370-438f-bd4f-e7e4cda13848](https://github.com/user-attachments/assets/e6be084b-7fcc-4321-b33d-374601c9c3df)
+
 
 
 ## Setting Page
