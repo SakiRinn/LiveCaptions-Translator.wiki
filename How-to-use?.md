@@ -9,7 +9,7 @@ We suggest you have .NET runtime 8.0 or higher installed. If you are not availab
 
 You need to follow [Microsoft's instructions](https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df) to enable vanilla Live captions application.
 
-Remember: Install all your language needed to save time.
+**Remember:** Install all your language needed to save time.
 
 ## Main Page
 
