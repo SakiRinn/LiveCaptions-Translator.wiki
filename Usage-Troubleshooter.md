@@ -2,7 +2,7 @@ This page tries to solve some common issues.
 
 ## Windows Defender tells me it's a virus!
 
-Except the first version, GitHub Action auto CI compiles all the builds. All the codes are opensource in this repo.
+GitHub Action auto CI compiles all the builds. All the codes are opensource in this repo.
 
 Besides, we currently don't have money or motivation to buy a certification to sign this. So, if you still don't trust this you can compile your own build.
 
