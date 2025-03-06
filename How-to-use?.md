@@ -13,7 +13,7 @@ Remember: Install all your language needed to save time.
 
 ## Main Page
 
-Main Page gives its main functions, get the text from vanilla Live captions and the translated result. It will use Google Translate v1 by default.
+Main Page gives its main functions, get the text from vanilla LiveCaptions and the translated result. It will use Google Translate v1 by default.
 
 ![image](https://github.com/user-attachments/assets/b6fd1dda-e538-4532-aecd-316ec93cba0e)
 
