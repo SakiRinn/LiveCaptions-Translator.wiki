@@ -45,3 +45,5 @@ If you directly write a root of you api domain it might not work.
 
 
 ## I need xx function.
+
+[But...](https://github.com/SakiRinn/LiveCaptions-Translator/wiki/I-need-xx-function.-Why-don't-you-provide%3F)
