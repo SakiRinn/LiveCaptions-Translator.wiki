@@ -1,0 +1,43 @@
+## Prerequisite
+
+This tool is based on Windows LiveCaptions, which is available in Windows 11, version 22H2 and later.
+
+We suggest you have .NET runtime 8.0 or higher installed. If you are not available to install one, you can download the `with runtime` version but its size 
+ is bigger.
+
+## Turn on live captions
+
+You need to follow [Microsoft's instructions](https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df) to enable vanilla Live captions application.
+
+Remember: Install all your language needed to save time.
+
+## Main Page
+
+Main Page gives its main functions, get the text from vanilla Live captions and the translated result. It will use Google Translate v1 by default.
+
+![image](https://github.com/user-attachments/assets/b6fd1dda-e538-4532-aecd-316ec93cba0e)
+
+① will give you the ability to  display previous max 6 captions.
+
+② will stop the translate function but log to database only.
+
+③ will pop up an external window, including transparent mode.
+
+
+## Setting Page
+
+Setting Page shows the content you can config. It might be the translate frequency or the api you want to choose.
+![image](https://github.com/user-attachments/assets/4d92a0a2-3a05-425f-87d1-a8c1a8285b38)
+
+## Prompt Page
+
+Prompt Page allows you to set the prompt config for LLM. We have already given one for you to use.
+
+![image](https://github.com/user-attachments/assets/31c74841-86da-4dbd-8ebc-f4dd50edecdf)
+
+## History Page
+
+History Page shows all the content written to database. You can choose search, export to csv or clear them. You can also use Navicat or DataGrip to access databse file.
+
+![image](https://github.com/user-attachments/assets/569b90a7-0913-4d30-8499-1199f3fa1b61)
+
