@@ -13,7 +13,7 @@ This is a known issue in early version and should be solved by now. You can clic
 
 ## HTTP Error - unauthorized
 
-Checked the api you used, specifically, the api key part.
+Checked the api you used, especially, the api key part.
 
 ## [Translation Failed] The request was canceled due to the configured HttpClient.Timeout of 5 seconds elapsing.
 
