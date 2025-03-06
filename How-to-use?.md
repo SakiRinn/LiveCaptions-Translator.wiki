@@ -33,6 +33,8 @@ Setting Page shows the content you can config. It might be the translate frequen
 
 Prompt Page allows you to set the prompt config for LLM. We have already given one for you to use.
 
+**Note:** The `{0}` in the prompt indicates the target language, so please make sure that your prompt has `{0}`.
+
 ![image](https://github.com/user-attachments/assets/31c74841-86da-4dbd-8ebc-f4dd50edecdf)
 
 ## History Page
