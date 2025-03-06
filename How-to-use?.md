@@ -1,11 +1,12 @@
 This tool is based on Windows LiveCaptions, which is available in Windows 11, version 22H2 and later.
 
-We suggest you have .NET runtime 8.0 or higher installed. If you are not available to install one, you can download the `with runtime` version but its size 
- is bigger.
+We suggest you have .NET runtime 8.0 or higher installed. If you are not available to install one, you can download the `with runtime` version but its size is bigger.
 
 ## Turn on live captions
 
 You need to follow [Microsoft's instructions](https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df) to enable vanilla Live captions application.
+
+Most importantly, select **Position** > **Overlaid on screen** in Windows LiveCaption settings. Otherwise, you may encounter display glitches, such as unwanted margins appearing at the top or bottom of the screen.
 
 **Remember:** Install all your language needed to save time.
 
@@ -24,10 +25,14 @@ Main Page gives its main functions, get the text from vanilla LiveCaptions and t
 ![40a402da-7370-438f-bd4f-e7e4cda13848](https://github.com/user-attachments/assets/e6be084b-7fcc-4321-b33d-374601c9c3df)
 
 
-
 ## Setting Page
 
-Setting Page shows the content you can config. It might be the translate frequency or the api you want to choose.
+Setting Page shows the content you can config. It might be the translate frequency or the API you want to choose.
+
+Certain settings, such as *source language* and *microphone audio inclusion*, must be configured within Windows LiveCaptions. Therefore, we've provided a button for your convenience to quickly open Windows LiveCaptions.
+
+**Note:** Please click "Hide" to hide Windows LiveCaptions instead of closing it directly.
+
 ![image](https://github.com/user-attachments/assets/4d92a0a2-3a05-425f-87d1-a8c1a8285b38)
 
 ## Prompt Page
