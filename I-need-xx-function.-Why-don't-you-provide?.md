@@ -1,7 +1,0 @@
-We are happy to hear your opinions. 
-
-But you should know, the two maintainers are all students, and this is just a part-time project. The other contributors also write codes without payments.
-
-So we don't owe you anything. Be thankful, patient, or at least be nice. We are all normal people, don't be rude.
-
-We might add the function you suggest if we have spare time, but this is not guaranteed. You are welcome to open a [Discussions](https://github.com/SakiRinn/LiveCaptions-Translator/discussions) or even raise your own [PR](https://github.com/SakiRinn/LiveCaptions-Translator/pulls).
