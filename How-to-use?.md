@@ -31,6 +31,8 @@ Setting Page shows the content you can config. It might be the translate frequen
 
 Certain settings, such as *source language* and *microphone audio inclusion*, must be configured within Windows LiveCaptions. Therefore, we've provided a button for your convenience to quickly open Windows LiveCaptions.
 
+In case you don't know, the target language is editable.
+
 **Note:** Please click "Hide" to hide Windows LiveCaptions instead of closing it directly.
 
 ![image](https://github.com/user-attachments/assets/4d92a0a2-3a05-425f-87d1-a8c1a8285b38)
