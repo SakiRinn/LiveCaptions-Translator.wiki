@@ -22,7 +22,7 @@ Main Page gives its main functions, get the text from vanilla LiveCaptions and t
 
 ③ will open an external window, allowing your subtitles to be transparently overlaid onto the screen.
 
-![image](https://github.com/user-attachments/assets/1383d357-034c-42a6-8b68-e9e43c0faaa4)
+![image](https://github.com/user-attachments/assets/0e640876-ee0c-46cf-b064-ff0d7257ef27)
 
 
 ## Setting Page
